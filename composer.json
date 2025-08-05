@@ -1,10 +1,10 @@
 {
-    "name": "nickdnk/graph-sdk",
+    "name": "shogogg/graph-sdk",
     "description": "Facebook SDK for PHP 8+",
     "keywords": ["facebook", "sdk"],
     "type": "library",
-    "homepage": "https://github.com/nickdnk/php-graph-sdk",
-    "license": "proprietary",
+    "homepage": "https://github.com/shogogg/php-graph-sdk",
+    "license": "Facebook Platform",
     "authors": [
         {
             "name": "Facebook",
